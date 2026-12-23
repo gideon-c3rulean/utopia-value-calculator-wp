@@ -1,0 +1,50 @@
+/**
+ * Utopia Value Business Valuation Calculator - front-end styles.
+ */
+
+.utopia-value-calc {
+	width: 100%;
+	max-width: 100%;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.utopia-value-calc__frame {
+	display: block;
+	width: 100%;
+	max-width: 600px;
+	margin-left: auto;
+	margin-right: auto;
+	border: 0;
+	background: transparent;
+}
+
+.utopia-value-calc__attribution {
+	margin: 0.5em 0 0;
+	font-size: 0.8em;
+	text-align: center;
+	opacity: 0.8;
+}
+
+/* Block editor preview. */
+.utopia-value-calc-editor__preview {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	max-width: 600px;
+	margin: 0 auto;
+	padding: 24px 16px;
+	border: 1px dashed #8c8f94;
+	background: #f6f7f7;
+	text-align: center;
+}
+
+.utopia-value-calc-editor__title {
+	font-size: 15px;
+}
+
+.utopia-value-calc-editor__summary,
+.utopia-value-calc-editor__note {
+	font-size: 13px;
+	color: #50575e;
+}

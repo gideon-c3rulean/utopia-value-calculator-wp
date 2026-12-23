@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "utopia-value/calculator",
+	"version": "1.0.0",
+	"title": "Utopia Value Calculator",
+	"category": "widgets",
+	"icon": "chart-line",
+	"description": "Embed the free Utopia Value indicative business valuation calculator.",
+	"keywords": [ "valuation", "calculator", "business" ],
+	"textdomain": "utopia-value-calculator",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"currency": {
+			"type": "string",
+			"default": ""
+		},
+		"industry": {
+			"type": "string",
+			"default": ""
+		},
+		"theme": {
+			"type": "string",
+			"default": ""
+		},
+		"height": {
+			"type": "number"
+		},
+		"showAttribution": {
+			"type": "boolean"
+		},
+		"align": {
+			"type": "string"
+		}
+	},
+	"editorScript": "file:./editor.js",
+	"style": "file:../../assets/css/frontend.css"
+}
